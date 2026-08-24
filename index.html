@@ -82,7 +82,7 @@
     /* Polaroid Image and Sticky Note */
     .polaroid-wrapper {
       position: relative;
-      flex: 0 0 220px;
+      flex: 0 0 240px;
       margin-top: 10px;
     }
 
@@ -96,9 +96,10 @@
 
     .polaroid img {
       width: 100%;
-      height: 230px;
+      height: 260px;
       object-fit: cover;
       display: block;
+      border-radius: 1px;
     }
 
     .sticky-note {
@@ -207,16 +208,19 @@
         <h1>Vivek Biju</h1>
         <div class="subtitle">AI Engineer — Agentic Systems & Production MLOps</div>
         <p>
-          I am a production-focused <strong>AI Engineer</strong> based in the United Kingdom, specializing in bridging advanced mathematical research with enterprise software engineering. 
+          I am a production-focused <strong>AI Engineer</strong> based in the United Kingdom, specializing in bridging the gap between advanced mathematical research and enterprise-grade software engineering.
         </p>
         <p>
-          I hold an <strong>MSc in Artificial Intelligence from the University of Plymouth</strong>. My work spans Multi-Agent Stateful Orchestration (LangGraph), Enterprise GenAI/RAG Pipelines, Deep Reinforcement Learning (SAC), and MLOps.
+          I hold an <strong>MSc in Artificial Intelligence from the University of Plymouth</strong>, where my research centered on Explainable AI (Grad-CAM, SHAP), fine-tuned ResNet50 architectures, and hybrid clinical classifiers.
+        </p>
+        <p>
+          My technical core spans <strong>Multi-Agent Stateful Orchestration (LangGraph)</strong>, Enterprise GenAI/RAG Pipelines, Deep Reinforcement Learning (SAC), and end-to-end MLOps (Docker, MLflow, FastAPI, CI/CD).
         </p>
       </div>
 
       <div class="polaroid-wrapper">
         <div class="polaroid">
-          <img src="https://via.placeholder.com/220x230" alt="Vivek Biju">
+          <img src="vivek.jpeg" alt="Vivek Biju">
         </div>
         <div class="sticky-note">
           Thanks for stopping by — let's build robust AI systems! 🚀
@@ -233,13 +237,14 @@
         <a href="https://github.com/vivekbiju/AgenticOps" target="_blank" class="impact-link">View Project →</a>
       </div>
       <div class="project-sub">Autonomous B2B SaaS Incident Remediation & Control Center</div>
-      <p>An enterprise-grade, stateful platform designed to transform raw incident logs into audited customer playbooks using LangGraph state machines, Human-in-the-Loop gates, and Elasticsearch hybrid retrieval.</p>
+      <p>An enterprise-grade, stateful platform designed to transform raw incident logs into audited, actionable customer remediation playbooks using LangGraph state machines, Human-in-the-Loop approval gates, and Matryoshka-compressed Elasticsearch hybrid retrieval.</p>
       <div class="tags">
         <span class="tag">LangGraph</span>
         <span class="tag">Elasticsearch</span>
         <span class="tag">FastAPI</span>
         <span class="tag">Docker</span>
         <span class="tag">LangSmith</span>
+        <span class="tag">Terraform</span>
       </div>
     </div>
 
@@ -249,13 +254,14 @@
         <a href="https://github.com/vivekbiju/RAG-project" target="_blank" class="impact-link">View Project →</a>
       </div>
       <div class="project-sub">Enterprise Technical QA Microservice</div>
-      <p>Decoupled AI microservice featuring two-stage retrieval (ChromaDB + FlashRank reranking) achieving 100% RAGAS Faithfulness across complex technical manuscripts.</p>
+      <p>Decoupled AI microservice featuring two-stage retrieval (ChromaDB + FlashRank cross-encoder reranking) achieving 100% RAGAS Faithfulness across complex technical manuscripts.</p>
       <div class="tags">
         <span class="tag">ChromaDB</span>
         <span class="tag">FlashRank</span>
         <span class="tag">RAGAS</span>
         <span class="tag">FastAPI</span>
         <span class="tag">Streamlit</span>
+        <span class="tag">Docker</span>
       </div>
     </div>
 
@@ -265,32 +271,53 @@
         <a href="https://github.com/vivekbiju/XAI-For-Skin-Cancer-Detection" target="_blank" class="impact-link">View Project →</a>
       </div>
       <div class="project-sub">MSc Final Project — University of Plymouth</div>
-      <p>Clinical decision support engine pairing fine-tuned ResNet50 feature extraction with XGBoost classification and dual-layer Explainable AI (Grad-CAM & SHAP).</p>
+      <p>End-to-end clinical decision support system pairing a fine-tuned ResNet50 CNN backbone with XGBoost classification heads and dual-layer Explainable AI (Grad-CAM spatial attention & SHAP feature attribution).</p>
       <div class="tags">
         <span class="tag">ResNet50</span>
         <span class="tag">XGBoost</span>
         <span class="tag">Grad-CAM</span>
         <span class="tag">SHAP</span>
         <span class="tag">PyTorch</span>
+        <span class="tag">FastAPI</span>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-header">
+        <h3 class="project-title">🚀 Slang-Aware Sentiment Engine</h3>
+        <a href="https://github.com/vivekbiju/Sentiment-Analysis-Model" target="_blank" class="impact-link">View Project →</a>
+      </div>
+      <div class="project-sub">Compound AI Architecture with Edge Optimization</div>
+      <p>Dual-layer system decoding informal digital text and UK slang. Uses an ONNX-quantized DistilBERT model (~49ms latency) paired with a Gemini 1.5 Flash agent triage gateway and MLflow tracking.</p>
+      <div class="tags">
+        <span class="tag">DistilBERT</span>
+        <span class="tag">ONNX Runtime</span>
+        <span class="tag">Gemini API</span>
+        <span class="tag">MLflow</span>
+        <span class="tag">SHAP</span>
       </div>
     </div>
 
     <!-- Skills Section -->
-    <h2 class="section-title" id="skills">Technical Skills</h2>
-    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px;">
+    <h2 class="section-title" id="skills">Technical Matrix</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px;">
       <div>
         <h3 style="margin-bottom: 5px;">AI & LLM Architectures</h3>
-        <p style="font-size: 0.95rem; color: #555;">LangChain, LangGraph, RAG, ChromaDB, Elasticsearch, FlashRank, RAGAS, Gemini API</p>
+        <p style="font-size: 0.95rem; color: #555;">LangChain (LCEL), LangGraph, RAG, ChromaDB, Elasticsearch, FlashRank, RAGAS Benchmarking, Google Gemini API, Hugging Face</p>
       </div>
       <div>
-        <h3 style="margin-bottom: 5px;">MLOps & Infrastructure</h3>
-        <p style="font-size: 0.95rem; color: #555;">Docker, FastAPI, GitHub Actions, MLflow, LangSmith, AWS, GCP, Linux</p>
+        <h3 style="margin-bottom: 5px;">ML, CV & Reinforcement Learning</h3>
+        <p style="font-size: 0.95rem; color: #555;">PyTorch, TensorFlow, Scikit-Learn, XGBoost, ResNet50, Grad-CAM, SHAP, Gymnasium, Soft Actor-Critic (SAC), NSGA-II</p>
+      </div>
+      <div>
+        <h3 style="margin-bottom: 5px;">Deployment & Infrastructure</h3>
+        <p style="font-size: 0.95rem; color: #555;">Docker, Docker Compose, FastAPI, Streamlit, MLflow, GitHub Actions, AWS Certified Cloud Practitioner, GCP, Linux, Git</p>
       </div>
     </div>
 
     <!-- Contact Section -->
     <h2 class="section-title" id="contact">Let's Connect</h2>
-    <p>Open to AI Engineering roles in the UK focusing on agentic orchestration, RAG architectures, and production MLOps.</p>
+    <p>Open to AI Engineering roles in the UK focusing on agentic orchestration, enterprise GenAI architectures, and production MLOps.</p>
     <p>
       <a href="https://www.linkedin.com/in/vivek-biju-540468383/" target="_blank" class="impact-link">LinkedIn →</a> &nbsp;|&nbsp; 
       <a href="mailto:vivekbijubxr@gmail.com" class="impact-link">Email Me →</a>
